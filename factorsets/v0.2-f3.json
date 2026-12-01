@@ -1,0 +1,144 @@
+{
+  "factorSet": "v0.2-f3",
+  "metodikaVersion": "0.2",
+  "generatedAt": "2026-12-01",
+  "energy": {
+    "whPer1kIn": 0.1,
+    "whPer1kOut": 0.25,
+    "provisioning": 2.2,
+    "cacheReadShare": "list-price",
+    "cacheWriteShare": 1
+  },
+  "classes": {
+    "flash": 0.35,
+    "pro": 1,
+    "frontier": 3
+  },
+  "classMap": [
+    {
+      "pattern": "^claude-haiku-",
+      "class": "flash"
+    },
+    {
+      "pattern": "^claude-sonnet-",
+      "class": "pro"
+    },
+    {
+      "pattern": "^claude-(opus|fable|mythos)-",
+      "class": "frontier"
+    }
+  ],
+  "region": {
+    "key": "anthropic-global",
+    "gridIntensity": 0.37,
+    "pue": 1.15,
+    "cfe": null,
+    "providerFleet": null,
+    "wueSite": 0.12,
+    "wueSource": 2
+  },
+  "band": {
+    "energyLow": 0.5,
+    "energyHigh": 2,
+    "gridLow": 0.15,
+    "gridHigh": 0.45
+  },
+  "prices": [
+    {
+      "pattern": "^claude-(fable|mythos)-5-2(-\\d{8})?(\\[[^\\]]*\\])?$",
+      "priceIn": 8,
+      "priceCacheWrite": 10,
+      "priceCacheWrite1h": 16,
+      "priceCacheRead": 0.2,
+      "priceOut": 40,
+      "asOf": "2026-12-01"
+    },
+    {
+      "pattern": "^claude-(fable|mythos)-5-1(-\\d{8})?(\\[[^\\]]*\\])?$",
+      "priceIn": 10,
+      "priceCacheWrite": 12.5,
+      "priceCacheWrite1h": 20,
+      "priceCacheRead": 0.25,
+      "priceOut": 50,
+      "asOf": "2026-10-30"
+    },
+    {
+      "pattern": "^claude-(fable|mythos)-5(-\\d{8})?(\\[[^\\]]*\\])?$",
+      "priceIn": 10,
+      "priceCacheWrite": 12.5,
+      "priceCacheWrite1h": 20,
+      "priceCacheRead": 1,
+      "priceOut": 50,
+      "asOf": "2026-10-30"
+    },
+    {
+      "pattern": "^claude-opus-5-5(-\\d{8})?(\\[[^\\]]*\\])?$",
+      "priceIn": 4,
+      "priceCacheWrite": 5,
+      "priceCacheWrite1h": 8,
+      "priceCacheRead": 0.2,
+      "priceOut": 20,
+      "asOf": "2026-10-30"
+    },
+    {
+      "pattern": "^claude-opus-(5|4-[5-8])(-\\d{8})?(\\[[^\\]]*\\])?$",
+      "priceIn": 5,
+      "priceCacheWrite": 6.25,
+      "priceCacheWrite1h": 10,
+      "priceCacheRead": 0.5,
+      "priceOut": 25,
+      "asOf": "2026-10-30"
+    },
+    {
+      "pattern": "^claude-sonnet-5-5(-\\d{8})?(\\[[^\\]]*\\])?$",
+      "priceIn": 2,
+      "priceCacheWrite": 2.5,
+      "priceCacheWrite1h": 4,
+      "priceCacheRead": 0.1,
+      "priceOut": 10,
+      "asOf": "2026-10-30"
+    },
+    {
+      "pattern": "^claude-sonnet-5(-\\d{8})?(\\[[^\\]]*\\])?$",
+      "priceIn": 2,
+      "priceCacheWrite": 2.5,
+      "priceCacheWrite1h": 4,
+      "priceCacheRead": 0.2,
+      "priceOut": 10,
+      "asOf": "2026-10-30"
+    },
+    {
+      "pattern": "^claude-sonnet-4-[56](-\\d{8})?(\\[[^\\]]*\\])?$",
+      "priceIn": 3,
+      "priceCacheWrite": 3.75,
+      "priceCacheWrite1h": 6,
+      "priceCacheRead": 0.3,
+      "priceOut": 15,
+      "asOf": "2026-10-30"
+    },
+    {
+      "pattern": "^claude-haiku-5-5(-\\d{8})?(\\[[^\\]]*\\])?$",
+      "priceIn": 0.1,
+      "priceCacheWrite": 0.125,
+      "priceCacheWrite1h": 0.2,
+      "priceCacheRead": 0.01,
+      "priceOut": 0.5,
+      "asOf": "2026-10-30"
+    },
+    {
+      "pattern": "^claude-haiku-4-5(-\\d{8})?(\\[[^\\]]*\\])?$",
+      "priceIn": 1,
+      "priceCacheWrite": 1.25,
+      "priceCacheWrite1h": 2,
+      "priceCacheRead": 0.1,
+      "priceOut": 5,
+      "asOf": "2026-10-30"
+    }
+  ],
+  "inputs": {
+    "presets.workloads.json": "sha256:34d9333c9e0fab53042f9a75b42f615732d681ff2ecaff159a6ea0ae8a993f16",
+    "models.json": "sha256:a91164695cd134e1b4a6d737025b746fbd496d00e78240a135cdd7e68a24f967",
+    "regions.json": "sha256:ff18fd0358dca12d80ae61b650882c80344df904bfd5b32e0159810f470dcc5a",
+    "footprint.json": "sha256:e28cc163c1f4c1d2a8354b65ef0e6e85e766b4c6c8a8ce8ac1f37da95a519f03"
+  }
+}

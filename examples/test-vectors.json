@@ -1,0 +1,146 @@
+{
+  "factorSet": "v0.3-f1",
+  "note": "Each case is one request computed with factorsets/v0.3-f1.json and the formulas of METHODOLOGY.md, section 3. An implementation agrees when every expected value matches to ten significant figures.",
+  "cases": [
+    {
+      "name": "worked example: one Opus 5.5 request in a long coding session",
+      "input": {
+        "model": "claude-opus-5-5",
+        "speed": "standard",
+        "promptAboveThreshold": false,
+        "freshInput": 2000,
+        "cacheWrite5m": 0,
+        "cacheWrite1h": 5000,
+        "cacheRead": 400000,
+        "output": 1500
+      },
+      "expected": {
+        "attentionPairs": 3436125000,
+        "activeWh": 22.57963125,
+        "kWh": 0.05662971517,
+        "kWhLow": 0.02831485759,
+        "kWhHigh": 0.1132594303,
+        "kgCo2eLocation": 0.01982040031,
+        "kgCo2eLow": 0.003114634335,
+        "kgCo2eHigh": 0.07248603542,
+        "kgCo2eEmbodied": 0.002378448037,
+        "waterLitres": 0.2738493805,
+        "waterLowLitres": 0.09075656985,
+        "waterHighLitres": 0.6261855593,
+        "listCostUsd": 0.158
+      }
+    },
+    {
+      "name": "the same request in fast mode",
+      "input": {
+        "model": "claude-opus-5-5",
+        "speed": "fast",
+        "promptAboveThreshold": false,
+        "freshInput": 2000,
+        "cacheWrite5m": 0,
+        "cacheWrite1h": 5000,
+        "cacheRead": 400000,
+        "output": 1500
+      },
+      "expected": {
+        "attentionPairs": 3436125000,
+        "activeWh": 45.1592625,
+        "kWh": 0.1132594303,
+        "kWhLow": 0.05662971517,
+        "kWhHigh": 0.2265188607,
+        "kgCo2eLocation": 0.03964080062,
+        "kgCo2eLow": 0.006229268669,
+        "kgCo2eHigh": 0.1449720708,
+        "kgCo2eEmbodied": 0.004756896075,
+        "waterLitres": 0.5476987611,
+        "waterLowLitres": 0.1815131397,
+        "waterHighLitres": 1.252371119,
+        "listCostUsd": 0.316
+      }
+    },
+    {
+      "name": "a short Sonnet 5.5 prompt, as in the Google calibration row",
+      "input": {
+        "model": "claude-sonnet-5-5",
+        "speed": "standard",
+        "promptAboveThreshold": false,
+        "freshInput": 500,
+        "cacheWrite5m": 0,
+        "cacheWrite1h": 0,
+        "cacheRead": 0,
+        "output": 250
+      },
+      "expected": {
+        "attentionPairs": 281250,
+        "activeWh": 0.1128234375,
+        "kWh": 0.0002829611812,
+        "kWhLow": 0.0001414805906,
+        "kWhHigh": 0.0005659223625,
+        "kgCo2eLocation": 0.00009903641344,
+        "kgCo2eLow": 0.00001556286497,
+        "kgCo2eHigh": 0.000362190312,
+        "kgCo2eEmbodied": 0.00001188436961,
+        "waterLitres": 0.001368340702,
+        "waterLowLitres": 0.0004534825247,
+        "waterHighLitres": 0.003128855672,
+        "listCostUsd": 0.0035
+      }
+    },
+    {
+      "name": "100,000 fresh tokens on Sonnet 5.5, as in the Epoch calibration row",
+      "input": {
+        "model": "claude-sonnet-5-5",
+        "speed": "standard",
+        "promptAboveThreshold": false,
+        "freshInput": 100000,
+        "cacheWrite5m": 0,
+        "cacheWrite1h": 0,
+        "cacheRead": 0,
+        "output": 500
+      },
+      "expected": {
+        "attentionPairs": 5050125000,
+        "activeWh": 15.93264375,
+        "kWh": 0.03995907053,
+        "kWhLow": 0.01997953526,
+        "kWhHigh": 0.07991814105,
+        "kgCo2eLocation": 0.01398567468,
+        "kgCo2eLow": 0.002197748879,
+        "kgCo2eHigh": 0.05114761027,
+        "kgCo2eEmbodied": 0.001678280962,
+        "waterLitres": 0.1932336526,
+        "waterLowLitres": 0.06403966829,
+        "waterHighLitres": 0.4418491749,
+        "listCostUsd": 0.205
+      }
+    },
+    {
+      "name": "a Haiku 5.5 prompt above 100,000 tokens, with a five-minute cache write",
+      "input": {
+        "model": "claude-haiku-5-5",
+        "speed": "standard",
+        "promptAboveThreshold": true,
+        "freshInput": 30000,
+        "cacheWrite5m": 20000,
+        "cacheWrite1h": 0,
+        "cacheRead": 100000,
+        "output": 2000
+      },
+      "expected": {
+        "attentionPairs": 6552000000,
+        "activeWh": 5.08718,
+        "kWh": 0.01275864744,
+        "kWhLow": 0.00637932372,
+        "kWhHigh": 0.02551729488,
+        "kgCo2eLocation": 0.004465526604,
+        "kgCo2eLow": 0.0007017256092,
+        "kgCo2eHigh": 0.01633106872,
+        "kgCo2eEmbodied": 0.0005358631925,
+        "waterLitres": 0.06169813299,
+        "waterLowLitres": 0.02044741129,
+        "waterHighLitres": 0.1410793037,
+        "listCostUsd": 0.0375
+      }
+    }
+  ]
+}
