@@ -219,7 +219,6 @@ They do not support claims about a property, such as green, sustainable or carbo
 - Water figures mix bases: AWS reports water withdrawn, Google and LBNL water consumed. Off-site water is the least certain value.
 - The embodied proxy comes from one provider's figure for one kind of prompt.
 - Only products that send telemetry are counted, and thinking is assumed to be inside the output count.
-- The monthly report's comparison without the cache keeps the measured attention pairs, so it understates what the cache saves.
 
 ## 13. Related standards
 
