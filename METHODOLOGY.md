@@ -1,6 +1,6 @@
 # Token footprint methodology
 
-Methodology 0.3, factor set v0.3-f1, 1 December 2026. A working version: values move as better figures are published, and every change gets a new factor set id (section 10).
+Methodology 0.3, factor set v0.3-f2, 22 December 2026. A working version: values move as better figures are published, and every change gets a new factor set id (section 10).
 
 This methodology estimates the electricity, greenhouse gas emissions and water behind the use of large language models, from the tokens each request consumed. Lundegaard uses it to report the footprint of its own use of Claude Code and Cowork, Anthropic's coding and knowledge-work agents, month by month. Lundegaard also sells AI footprint and optimisation services and uses this method in them.
 
@@ -112,16 +112,16 @@ The one price signal the rule leaves aside is Haiku 5.5's dearer rate for prompt
 | Fable 5.2, Mythos 5.2 | 8 | 0.20 | 0.025 | 2 |
 | Fable 5.1, Mythos 5.1 | 10 | 0.25 | 0.025 | none |
 | Fable 5, Mythos 5 | 10 | 1 | 0.1 | none |
-| Opus 5.5 | 4 | 0.20 | 0.05 | 2 |
+| Opus 5.6, Opus 5.5 | 4 | 0.20 | 0.05 | 2 |
 | Opus 5 | 5 | 0.50 | 0.1 | 2 |
 | Opus 4.5 to 4.8 | 5 | 0.50 | 0.1 | none |
-| Sonnet 5.5 | 2 | 0.10 | 0.05 | none |
+| Sonnet 5.6, Sonnet 5.5 | 2 | 0.10 | 0.05 | none |
 | Sonnet 5 | 2 | 0.20 | 0.1 | none |
 | Sonnet 4.5, Sonnet 4.6 | 3 | 0.30 | 0.1 | none |
 | Haiku 5.5 | 0.10 | 0.01 | 0.1 | none |
 | Haiku 4.5 | 1 | 0.10 | 0.1 | none |
 
-Anthropic list prices as of 30 October 2026, with Fable and Mythos 5.2, fast mode and the Haiku 5.5 threshold as of 1 December 2026. Every model has the same cache-write ratios, 1.25 and 2. A model that is not in the table stops the computation until it has been priced and a new factor set issued.
+Anthropic list prices as of 30 October 2026, with Fable and Mythos 5.2, fast mode and the Haiku 5.5 threshold as of 1 December 2026, and Opus 5.6 and Sonnet 5.6 as of 22 December 2026. Every model has the same cache-write ratios, 1.25 and 2. A model that is not in the table stops the computation until it has been priced and a new factor set issued.
 
 The measured anchors (section 6) set what a fresh token costs; a price ratio only says how much less or more another kind of token of the same model costs. Whatever margin the provider takes therefore largely cancels out, as long as it is the same on every token kind. That is the weak point. Between Fable 5 and Fable 5.1 the input price stayed at 10 USD while the cache-read price fell from 1 to 0.25: under this rule the cached tokens of Fable 5.1 take a quarter of the energy, which is a pricing decision and not a measured fact. Section 7 shows the result with a flat 0.1 instead.
 
@@ -174,7 +174,7 @@ Embodied hardware is reported on its own line, on top of the location-based figu
 
 One Opus 5.5 request in a coding session: 2,000 fresh input tokens, 5,000 written to the one-hour cache, 400,000 read from the cache, 1,500 output tokens.
 
-| Step | Factor set v0.3-f1 |
+| Step | Factor set v0.3-f2 |
 |---|---|
 | Shares | cache read 0.20 ÷ 4 = 0.05; one-hour cache write 8 ÷ 4 = 2 |
 | Input-equivalent tokens | 2,000 + 5,000 × 2 + 400,000 × 0.05 = 32,000 |
@@ -201,6 +201,7 @@ The id carries the methodology version and a running number: v0.3-f1 is the firs
 | v0.2-f2 | 25 November 2026 | a one-hour cache write is priced at its own list price, 2 times fresh input instead of 1.25; energy unchanged |
 | v0.2-f3 | 1 December 2026 | the cache-read share is each model's price ratio instead of 0.1 for every model; Fable and Mythos 5.2 priced |
 | v0.3-f1 | 1 December 2026 | methodology 0.3: the price rule both ways, the long-context term, water on IT energy, the embodied proxy, eGRID2023, AWS 2025 and LBNL 2024 values, fast mode |
+| v0.3-f2 | 22 December 2026 | Opus 5.6 and Sonnet 5.6 priced; no other value changed |
 
 ## 11. What the figures support
 
@@ -231,7 +232,7 @@ They do not support claims about a property, such as green, sustainable or carbo
 - Google, Measuring the environmental impact of delivering AI at Google scale, August 2025. <https://arxiv.org/abs/2508.15734> and <https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference>
 - Epoch AI, How much energy does ChatGPT use?, February 2025. <https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use>
 - Wilkins, Keshav and Mortier, HotCarbon 2024: a model of LLM inference energy needs an input-times-output term. <https://arxiv.org/abs/2407.04014>
-- Anthropic, Pricing, as of 1 December 2026. <https://platform.claude.com/docs/en/about-claude/pricing>
+- Anthropic, Pricing, as of 22 December 2026. <https://platform.claude.com/docs/en/about-claude/pricing>
 - Anthropic, Claude Code monitoring. <https://code.claude.com/docs/en/monitoring-usage>
 - US EPA, eGRID2023 rev2, summary tables. <https://www.epa.gov/egrid/summary-data>
 - Amazon, 2025 Sustainability Report, AWS summary: PUE 1.14 and WUE 0.12 litres withdrawn per kWh of IT load in 2025. <https://sustainability.aboutamazon.com/2025-aws-summary.pdf>

@@ -1,6 +1,6 @@
 {
-  "factorSet": "v0.3-f1",
-  "note": "Each case is one request computed with factorsets/v0.3-f1.json and the formulas of METHODOLOGY.md, section 3. An implementation agrees when every expected value matches to ten significant figures.",
+  "factorSet": "v0.3-f2",
+  "note": "Each case is one request computed with factorsets/v0.3-f2.json and the formulas of METHODOLOGY.md, section 3. An implementation agrees when every expected value matches to ten significant figures.",
   "cases": [
     {
       "name": "worked example: one Opus 5.5 request in a long coding session",

@@ -1,5 +1,13 @@
 # Changelog
 
+## Factor set v0.3-f2, 22 December 2026
+
+Claude Opus 5.6 and Claude Sonnet 5.6 are priced, at Anthropic's list prices. Opus 5.6 costs 4 USD per million fresh input tokens, 5 and 8 for the five-minute and one-hour cache write, 0.20 for a cache read and 20 for output, the same as Opus 5.5. Sonnet 5.6 costs 2, 2.50, 4, 0.10 and 10, the same as Sonnet 5.5. Both read their cache at 0.05 of fresh input, and neither has a long-context price.
+
+Anthropic lists a fast-mode price for Opus 5.6, 2 times standard, for Claude on Google Cloud (Anthropic managed). The set carries the same multiplier, so a fast request is priced rather than refused. Sonnet 5.6 has no fast mode.
+
+No other value changed: anything computed under v0.3-f1 comes out the same under v0.3-f2.
+
 ## Methodology 0.3, factor set v0.3-f1, 1 December 2026
 
 Published after an adversarial review of the first public draft, which found that the method trusted list prices only where they lowered the result, had no term for long contexts, and described two of its calibration figures wrongly.

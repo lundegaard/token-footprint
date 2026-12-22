@@ -3,11 +3,11 @@
 How Lundegaard estimates the electricity, emissions and water behind its use of AI models, from the tokens each request consumes.
 
 - [METHODOLOGY.md](METHODOLOGY.md) is the method: status and use, boundary, data, the calculation, every factor with its source and range, calibration, uncertainty, a worked example and the limitations.
-- [factorsets](factorsets/) holds every factor set that reported figures have been computed with, frozen. The current one is [v0.3-f1](factorsets/v0.3-f1.json).
+- [factorsets](factorsets/) holds every factor set that reported figures have been computed with, frozen. The current one is [v0.3-f2](factorsets/v0.3-f2.json).
 - [examples/test-vectors.json](examples/test-vectors.json) gives single requests with the figures the current set produces, so that another implementation can check itself.
 - [CHANGELOG.md](CHANGELOG.md) says what changed and why.
 
-The current version is methodology 0.3 with factor set v0.3-f1, from 1 December 2026. It is a working version and will change as better figures are published. It is an estimate, not a measurement, and has not been assured by a third party.
+The current version is methodology 0.3 with factor set v0.3-f2, from 22 December 2026. It is a working version and will change as better figures are published. It is an estimate, not a measurement, and has not been assured by a third party.
 
 ## Changes
 
